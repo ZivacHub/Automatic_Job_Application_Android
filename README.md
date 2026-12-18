@@ -2,7 +2,7 @@
 
 Android aplikacija napisana u Kotlinu s Jetpack Compose-om i Material 3 temom.
 
-Poslovi je mobilna verzija (integracija) web aplikacije "Studentski poslovi" koja je već napravljena (vlastiti repozitorij "Automatic_Job_Application"). Web aplikacija skuplja oglase za studentske poslove, ocjenjuje ih i priprema prijavu poslodavcu. Ovdje se ne prepisuje cijela web aplikacija u Kotlin, nego se gradi mobilni dio uz nju.
+Poslovi je mobilna verzija (integracija) web aplikacije "Studentski poslovi" koja je već napravljena: https://github.com/ZivacHub/student-job-assistant. Web aplikacija skuplja oglase za studentske poslove, ocjenjuje ih i priprema prijavu poslodavcu. Ovdje se ne prepisuje cijela web aplikacija u Kotlin, nego se gradi mobilni dio uz nju.
 
 ## Verzija 1
 
