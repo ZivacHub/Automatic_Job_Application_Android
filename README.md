@@ -15,6 +15,10 @@ Prva verzija je kostur aplikacije s probnim podacima (oglasi, tvrtke i kontakti 
 - Ekran s detaljima oglasa i povratak na popis.
 - Svijetla i tamna tema prema postavci sustava.
 
+Snimke zaslona s mobitela (Samsung Galaxy S22, tamna tema):
+
+<img src="docs/slike/popis.png" alt="Popis oglasa" width="300"> <img src="docs/slike/detalji.png" alt="Detalji oglasa" width="300">
+
 ## Teme s laboratorijskih vježbi
 
 | Vježba | Što je u aplikaciji |
