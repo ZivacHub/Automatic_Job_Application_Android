@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.Poslovi" parent="android:Theme.Material.NoActionBar" />
+</resources>
